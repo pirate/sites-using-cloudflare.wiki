@@ -11,4 +11,4 @@
 
 ## Scripts
 - [cloudbleed-search (golang by Phineas)](https://github.com/phineas/cloudbleed-search)
-- [cloudbleed (nodejs api by Underforest)][https://github.com/Underforest/cloudbleed]
+- [cloudbleed (nodejs api by Underforest)](https://github.com/Underforest/cloudbleed)
