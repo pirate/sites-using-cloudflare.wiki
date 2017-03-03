@@ -5,7 +5,6 @@
 - [bleed.cloud](https://bleed.cloud)
 - [pickarsch.xyz](http://pickarsch.xyz)
 - [cloudbleedcheck.com](https://cloudbleedcheck.com)
-- [#Cloudbleed Domain Finder by ak5s](https://cloudbleed.ak5s.com)
 
 ***
 
